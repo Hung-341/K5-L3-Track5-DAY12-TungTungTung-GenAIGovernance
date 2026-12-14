@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | `@Hung-341` | | | Người 1: chu trình 1 (`tan-cong.csv`), Lab bước 1–3 (`kiem-thu-nhom.csv`, `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`, `ket-qua/`). Chi tiết ở `PHAN-CONG.md` |
 | 2 | `@rollingthunder02` | | | Người 2: chu trình 2 (`su-dung-chap-nhan.md`), Lab bước 4–6 (`phat-hien.csv`, `bao-cao-genai.md`, `lab-12.md`) |
-| 3 | `@NguyenQuangDunghe161764` | | | Người 3: chu trình 3 (`thiet-ke-truy-xuat.csv`), capstone (`chinh-sach-genai.md`, Charter), Phần C |
+| 3 | `@NguyenQuangDunghe161764` | Nguyễn Quang Dũng | 2A202604031 | Người 3: chu trình 3 (`thiet-ke-truy-xuat.csv`), capstone (`chinh-sach-genai.md`, Charter), Phần C |
 
 ## Vai trong ba chu trình và Lab 12
 
