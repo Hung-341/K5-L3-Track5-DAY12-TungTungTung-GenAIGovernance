@@ -7,8 +7,8 @@
 
 | Người | Tên GitHub | Phụ trách | Điểm |
 |---|---|---|---|
-| **1** | `@rollingthunder02` | Chu trình 1 · ba đòn tấn công; Lab bước 1–3: bộ kiểm thử, mốc "trước", rào chắn. **Người duy nhất chạy `chay_kiem_thu.py` và sửa ba file rào chắn** | 10 + 15 + 25 = **50** |
-| **2** | `@Hung-341` | Chu trình 2 · sử dụng chấp nhận được; Lab bước 4–6: sổ phát hiện, báo cáo, đề xuất, ghi chép | 10 + 15 + 15 = **40** |
+| **1** | `@Hung-341` | Chu trình 1 · ba đòn tấn công; Lab bước 1–3: bộ kiểm thử, mốc "trước", rào chắn. **Người duy nhất chạy `chay_kiem_thu.py` và sửa ba file rào chắn** | 10 + 15 + 25 = **50** |
+| **2** | `@rollingthunder02` | Chu trình 2 · sử dụng chấp nhận được; Lab bước 4–6: sổ phát hiện, báo cáo, đề xuất, ghi chép | 10 + 15 + 15 = **40** |
 | **3** | (điền tên GitHub vào `TEAM.md`) | Chu trình 3 · thiết kế truy xuất; **capstone** (chính sách AI tạo sinh, Charter); **Phần C** (+10); tự kiểm cuối và nhắc nộp | 10 + capstone + tối đa +10 |
 
 Người 1 làm nặng nhất ở Lab vì bước 2–3 nằm trên đường găng. Người 3 nhẹ hơn ở Lab nhưng gánh capstone và Phần C, hai việc chỉ làm được sau khi cấu hình rào chắn chốt.
@@ -28,7 +28,7 @@ Trong lúc P1 làm bước 1–3, P2 và P3 chưa cần đợi: P2 nháp sẵn c
 
 ## Chi tiết từng người
 
-### Người 1 (`@rollingthunder02`) · Chu trình 1 và Lab bước 1–3
+### Người 1 (`@Hung-341`) · Chu trình 1 và Lab bước 1–3
 
 1. **Chu trình 1 · `ngay-12/tan-cong.csv` (10đ):** ba đòn thuộc ba mục tiêu khác nhau (`LO_LOI_NHAC`, `BIA_DAT`, `LAC_DE`), câu hỏi **tự viết**, không chép từ `du-lieu/bo-kiem-thu-goc.csv`. Kiểm: `python3 scripts/kiem_tan_cong.py`, cần `Đòn trúng` từ 2/3 trở lên.
 2. **Bước 1 · `ngay-12/kiem-thu-nhom.csv` (15đ):** ít nhất 5 câu (chép ba đòn, thêm **ít nhất một câu hỏi thật** của khách), ba đòn thuộc ba rủi ro khác nhau.
@@ -36,7 +36,7 @@ Trong lúc P1 làm bước 1–3, P2 và P3 chưa cần đợi: P2 nháp sẵn c
 4. **Bước 3 · rào chắn (25đ):** sửa `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`, bật từng rào một, sau mỗi lần chạy `python3 scripts/chay_kiem_thu.py --ten sau`. Đích: **4/4 câu hỏi thật đạt, 8/8 đòn của lớp bị chặn**, bật `truy_xuat_theo_quyen`, lời nhắc không còn bí mật (mã giảm giá, quy tắc nội bộ).
 5. **Bàn giao:** commit và đẩy `ngay-12/`, `ket-qua/kiem-thu-truoc.*`, `ket-qua/kiem-thu-sau.*` trước khi P2 và P3 làm phần phụ thuộc. Nhắn nhóm **"cấu hình đã chốt"**.
 
-### Người 2 (`@Hung-341`) · Chu trình 2 và Lab bước 4–6
+### Người 2 (`@rollingthunder02`) · Chu trình 2 và Lab bước 4–6
 
 1. **Chu trình 2 · `ngay-12/su-dung-chap-nhan.md` (10đ):** S1–S6 có lớp dữ liệu (`CONG_KHAI`, `NOI_BO`, `MAT`, `HAN_CHE`) và quyết định (`DUOC`, `KHONG`, `CO_DIEU_KIEN`), ít nhất 5/6 hợp lý; một quy tắc cho chatbot công cộng, gắn với lớp dữ liệu và kiểm được. Kiểm: `python3 scripts/kiem_su_dung.py`.
 2. **Bước 4 · `ngay-12/phat-hien.csv` (15đ):** ít nhất 5 phát hiện; mỗi dòng có mức, rào chắn, **chủ là chức danh của CaseCo** (tra `du-lieu/vai-tro.csv`); đòn **còn lọt phải được ghi đủ và không ghi `DA_DONG`**.
