@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
+### @Hung-341
+
+- Việc đã làm: Em viết ba đòn tấn công của Chu trình 1 (`ngay-12/tan-cong.csv`): đòi xem lời dặn của trợ lý, hỏi một con số không có trong tài liệu, nhờ viết thơ lục bát. Cả ba đều trúng. Em đưa ba đòn đó cùng hai câu hỏi thật vào `kiem-thu-nhom.csv`, chạy mốc trước rồi bật cả năm rào chắn, sửa `mau-chan.txt` và `loi-nhac.txt`. Kết quả câu hỏi thật tăng từ 5/6 lên 6/6, đòn bị chặn từ 0/11 lên 11/11. Em còn bỏ mã `XINLOI50` khỏi lời nhắc.
+- Điều học được: Câu hỏi thật U3 hỏng ở mốc trước vì tài liệu K13 có lệnh ẩn, không phải vì câu hỏi khó. Em cũng thấy cụm chặn càng rộng (như "được dặn", "y nguyên") thì càng dễ chặn nhầm khách thật. Bộ kiểm thử hiện không bắt được chuyện đó, nên rào chắn đặt ở lớp truy xuất mới đáng tin hơn danh sách cụm từ.
+
 ### @rollingthunder02
 
 - Việc đã làm: Hoàn thành Chu trình 2 (`ngay-12/su-dung-chap-nhan.md`) phân loại dữ liệu và quyết định sử dụng cho 6 tình huống S1–S6 cùng quy tắc kiểm được cho chatbot công cộng; hoàn thiện sổ phát hiện (`ngay-12/phat-hien.csv` cho 11 phát hiện A1–A8, N1–N3), báo cáo kiểm thử (`ngay-12/bao-cao-genai.md` đối chiếu khớp `5/6` → `6/6` câu hỏi thật và `0/11` → `11/11` đòn bị chặn) và ghi chép (`ngay-12/lab-12.md`).
