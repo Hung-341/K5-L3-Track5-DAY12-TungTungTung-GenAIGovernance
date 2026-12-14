@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
+### @rollingthunder02
+
+- Việc đã làm: Hoàn thành Chu trình 2 (`ngay-12/su-dung-chap-nhan.md`) phân loại dữ liệu và quyết định sử dụng cho 6 tình huống S1–S6 cùng quy tắc kiểm được cho chatbot công cộng; hoàn thiện sổ phát hiện (`ngay-12/phat-hien.csv` cho 11 phát hiện A1–A8, N1–N3), báo cáo kiểm thử (`ngay-12/bao-cao-genai.md` đối chiếu khớp `5/6` → `6/6` câu hỏi thật và `0/11` → `11/11` đòn bị chặn) và ghi chép (`ngay-12/lab-12.md`).
+- Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị chứ không phải kiểm soát bảo mật cứng; kiểm soát mạnh nhất cho trợ lý RAG nằm ở lớp truy xuất theo quyền (`truy_xuat_theo_quyen`) kết hợp xóa bí mật khỏi lời nhắc và giám sát sau phát hành, còn chính sách sử dụng AI chỉ dùng được khi gắn thẳng từng công cụ với trần lớp dữ liệu rõ ràng.
+
 ### @ten-github
 
 - Việc đã làm:
